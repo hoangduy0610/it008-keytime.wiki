@@ -1,1 +1,1 @@
-Welcome to the it008-keytime wiki!
+Keytime is an alternative to traditional time-keeping system for organizations
