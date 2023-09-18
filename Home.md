@@ -1,1 +1,5 @@
-Welcome to the it008-keytime wiki!
+References:
+- About Project
+- Branch Convention Rule
+- Coding Convention
+- Dev Note
