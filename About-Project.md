@@ -1,1 +1,1 @@
-Keytime is an alternative to traditional time-keeping system for organizations
+Keytime is an alternative to traditional equipment management system for organizations
