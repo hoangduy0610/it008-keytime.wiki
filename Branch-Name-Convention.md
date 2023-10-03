@@ -1,5 +1,5 @@
 1. Primary Branch: `main`
-2. Staging Branch: `develop`
+2. Staging Branch: `stage`
 3. Naming convention:
 
 - For releases: `release/<release code or note>` **(Team lead will create this branch)**
